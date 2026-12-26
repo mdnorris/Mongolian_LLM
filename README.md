@@ -36,6 +36,37 @@ The raters also gave an overall score, which favored Claude by 0.54 points. Trea
 
 Both models gave the same translation here, as they did for 61 of the 204 phrases.
 
+## Where the raters disagreed
+
+The two raters, labeled O and U in the data, often gave the same translation different scores. This table covers both models together, about 408 ratings per rater for each measure.
+
+| Measure | O average | U average | Same score | Within one point |
+| --- | --- | --- | --- | --- |
+| Fluency | 4.02 | 4.06 | 51% | 94% |
+| Tone match | 3.04 | 3.63 | 42% | 92% |
+| Adequacy | 3.98 | 4.85 | 25% | 84% |
+| Faithfulness | 3.54 | 4.83 | 18% | 59% |
+| Overall | 3.38 | 4.56 | 18% | 60% |
+
+- **They used the scale differently.** U gave a 5 for faithfulness 88% of the time, while O did so 15% of the time. For tone, O gave a 3 to 95% of translations.
+- **Fluency was the most consistent measure.** Both raters had nearly the same average, and both preferred ChatGPT.
+- **Agreement beyond chance was low.** Linear-weighted kappa was 0.24 for Claude's fluency, and 0.06 or lower for everything else.
+- **They rarely preferred opposite models.** This happened on 2 to 11 of the 204 phrases, depending on the measure. More often, one rater saw a difference and the other scored a tie.
+
+![Distribution of scores from each rater, by measure and model](figures/04_rater_distributions.png)
+
+Three of the widest gaps:
+
+| Mongolian | Reference | Translation | Measure | O | U |
+| --- | --- | --- | --- | --- | --- |
+| Монголчууд байгаль дэлхийгээ хайрладаг. | Mongolians love nature. | Mongolians cherish the natural world. (ChatGPT) | Adequacy | 1 | 5 |
+| Зам ямар байхаас шалтгаална. | It depends on traffic. | It depends on the road conditions. (ChatGPT) | Adequacy | 1 | 5 |
+| Нэг талын тийз | One way ticket | One-way ticket (ChatGPT) | Overall | 1 | 5 |
+
+In the last example, Claude's translation was identical, and O gave it a 5.
+
+**What this means for the results:** comparing the two models within each rater's own scores is safer than reading the averages as absolute quality. The overall score is the least reliable. O favored Claude by 0.90 points and U by 0.18, and O scored 44 of the 61 identical pairs differently. A future round would benefit from a shared scoring guide with examples, practice ratings and a third rater to settle large gaps.
+
 ## Running it
 
 You need Python 3.11.
@@ -80,7 +111,7 @@ The first run downloads several gigabytes of model weights. It works on a CPU or
 
 ## Limits
 
-- There are only two raters, and their exact scores often differ. They used the scale differently, especially for tone.
+- There are only two raters, and they [often disagreed](#where-the-raters-disagreed), most of all on faithfulness and the overall score.
 - Each model gave one translation per phrase, and the dataset does not record the model versions.
 - The phrases cover tourism only, so the results may not carry over to other topics.
 
