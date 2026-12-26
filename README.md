@@ -1,49 +1,87 @@
-# Mongolian–English translation analysis
+# Mongolian–English Translation with LLMs
 
-The project input is **Mongolian_Translation.csv** in this folder. It contains all 33 original columns and 204 source items, each with a Claude and a ChatGPT translation. Extract the entire ZIP before running the code. The scripts locate data and outputs relative to this folder. The notebook uses its sibling Python modules.
+How well do Claude and ChatGPT translate everyday Mongolian into English, and do automatic scores agree with human judgment?
 
-## Reproduce the submitted analysis
+This project compares the two models on **204 tourism phrases**, from booking questions to etiquette and safety. Two people rated every translation, and four automatic metrics scored the same outputs. I created the dataset for a CS230 deep learning project.
 
-In a Python 3.11 environment, open a terminal in this folder and run:
+## Key findings
+
+- **ChatGPT reads more fluently.** It scored 0.30 points higher for fluency on a five-point scale, and both raters agreed on the direction.
+- **Accuracy is about even.** Differences in adequacy, faithfulness and tone were small, and their intervals include zero.
+- **Automatic metrics don't separate the models.** The intervals for BLEU, chrF++, BERTScore and COMET all include zero.
+- **Automatic metrics are a weak guide to human ratings.** Where the two translations differed, no metric had more than a 0.19 rank correlation with any human rating.
+
+![Human ratings of translation quality for Claude and ChatGPT](figures/02_human_ratings.png)
+
+| Measure | Claude | ChatGPT | Difference (95% interval) |
+| --- | --- | --- | --- |
+| Fluency (1–5) | 3.89 | 4.19 | +0.30 (+0.22 to +0.38) |
+| Adequacy (1–5) | 4.41 | 4.41 | +0.01 (−0.06 to +0.08) |
+| Faithfulness (1–5) | 4.21 | 4.15 | −0.05 (−0.12 to +0.02) |
+| Tone match (1–5) | 3.32 | 3.35 | +0.03 (−0.02 to +0.07) |
+| BLEU | 34.33 | 35.67 | +1.34 (−2.80 to +5.04) |
+| chrF++ | 57.48 | 57.21 | −0.26 (−2.57 to +2.13) |
+| BERTScore F1 | 0.9568 | 0.9548 | −0.0020 (−0.0048 to +0.0009) |
+| COMET | 0.8836 | 0.8819 | −0.0017 (−0.0086 to +0.0052) |
+
+The raters also gave an overall score, which favored Claude by 0.54 points. Treat it with caution: one rater gave different overall scores to 44 pairs of identical translations.
+
+## Example
+
+| | Text |
+| --- | --- |
+| Mongolian | Аялахад танд чухал зүйлс юу юу байж болохыг мэдмээр байна. |
+| Reference | I'd love to learn more about your travel preferences. |
+| Claude and ChatGPT | I'd like to know what matters to you when you travel. |
+
+Both models gave the same translation here, as they did for 61 of the 204 phrases.
+
+## Running it
+
+You need Python 3.11.
 
 ```sh
-python -m pip install -r requirements.txt
+git clone https://github.com/NA-Git/Mongolian_LLM.git
+cd Mongolian_LLM
+pip install -r requirements.txt
 python run_analysis.py
 ```
 
-This recomputes BLEU, chrF++, human metrics, paired intervals, reference sensitivity and class results. It matches all 408 saved neural-score records to the CSV by item, system, source, reference and translation, checks their system summaries, and rebuilds the diagnostic CSVs, eight PNGs, figure ZIP and PDF chartbook. The saved neural scores let this run complete without downloading models.
+This recalculates the scores and intervals, then rebuilds the charts and PDF chartbook. It uses saved BERTScore and COMET results, so there are no models to download.
 
-## Recompute the neural scores
+To recalculate those two as well:
 
 ```sh
-python -m pip install -r requirements-neural.txt
+pip install -r requirements-neural.txt
 python run_analysis.py --refresh-neural
 ```
 
-The first inference run needs the pretrained model weights. The neural notebook, **Mongolian_BERTScore_COMET.ipynb**, runs the same scoring functions on its own. After using the notebook, run the standard command to refresh the figures. Raw English BERTScore uses RoBERTa-large layer 17, without IDF or baseline rescaling. Reference-based COMET uses Unbabel/wmt22-comet-da. Model outputs in the input CSV are treated as fixed. A CPU or CUDA GPU can be used; floating-point results can vary slightly across devices and libraries.
+The first run downloads several gigabytes of model weights. It works on a CPU or an NVIDIA GPU, and results can vary slightly between machines.
 
 ## Files
 
-| File or folder | Purpose |
-|---|---|
-| project_paths.py | Resolves the dataset and output folders. |
-| translation_metrics.py | Corpus and class scores, human ratings, unweighted kappa, paired bootstrap, and reference sensitivity. The original optional answer-key, binary-similarity and tree-scoring commands are also retained for their separate input formats. |
-| semantic_scores.py and Mongolian_BERTScore_COMET.ipynb | Read source, reference and system outputs from the full CSV and calculate BERTScore and COMET. |
-| figure_data.py | Joins the saved scorer outputs to the input rows and calculates item-level differences and rank correlations. |
-| export_diagnostics.py | Exports wins and ties, distinct-output differences, rater agreement and metric correlations. |
-| plot_metrics.py | Renders the eight-page chartbook, individual figures and figure ZIP. |
-| results/ | Translation metrics JSON, original BERTScore and COMET item and summary CSVs, and three diagnostic CSVs. |
-| figures/ | Eight individual 180 dpi PNG figures, numbered in chartbook order. |
-| reports/ | Evaluation and illustrated summary in Word and PDF, metrics chartbook in PDF, and the figure ZIP. |
-| build_evaluation_report.py, build_metric_summary.py and report_sources.json | Assemble the Word reports and their citations. The narrative and quoted examples describe this specific 204-item study. |
+| Path | Contents |
+| --- | --- |
+| `Mongolian_Translation.csv` | The dataset: source, references, both translations and all ratings |
+| `run_analysis.py` | Runs the full analysis |
+| `translation_metrics.py` | BLEU, chrF++, human ratings, agreement and bootstrap intervals |
+| `semantic_scores.py`, `Mongolian_BERTScore_COMET.ipynb` | BERTScore and COMET, as a script and a notebook |
+| `figure_data.py`, `export_diagnostics.py`, `plot_metrics.py` | Combine the scores, export tables and draw the charts |
+| `results/` | Saved scores and tables |
+| `figures/`, `reports/` | Eight charts and the [PDF chartbook](reports/Mongolian_Translation_Metrics.pdf) |
+| `build_evaluation_report.py`, `build_metric_summary.py` | Optional scripts that write Word reports to `reports/` |
 
-The default reference is **Proper_Translation**. The reference-sensitivity analysis also scores **English** on its own and both references together. The original **GhatGPT** spelling in rating headers is recognized. Empty ratings stay missing. Model differences are ChatGPT minus Claude. The uncertainty intervals use 5,000 paired item resamples with seed 230.
+## Method notes
 
-To rebuild the Word documents after regenerating the figures:
+- `Proper_Translation` is the main reference. `English` is a second phrasing, used to test how much the reference wording matters. Switching to it reverses the BLEU ranking.
+- Differences are ChatGPT minus Claude. Intervals use 5,000 paired resamples with a fixed seed.
+- BERTScore uses RoBERTa-large, layer 17. COMET uses `Unbabel/wmt22-comet-da`.
+- Some rating columns are spelled `GhatGPT` in the dataset. The code handles this.
 
-```sh
-python build_evaluation_report.py
-python build_metric_summary.py
-```
+## Limits
 
-To refresh their PDF counterparts, export the rebuilt Word files to PDF from Word or LibreOffice. The figure PDF is rendered directly by Python.
+- There are only two raters, and their exact scores often differ. They used the scale differently, especially for tone.
+- Each model gave one translation per phrase, and the dataset does not record the model versions.
+- The phrases cover tourism only, so the results may not carry over to other topics.
+
+**Stack:** Python, pandas, sacreBLEU, BERTScore, COMET, PyTorch
