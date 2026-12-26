@@ -1,0 +1,6 @@
+dimension,Claude_higher,tie,ChatGPT_higher,matched_items,different_output_delta,identical_output_nonzero
+Fluency,16,102,86,204,0.42657342657342656,9
+Adequacy,28,139,37,204,0.02097902097902098,3
+Faithfulness,56,116,32,204,-0.07692307692307693,6
+Tone Match,23,143,38,204,0.03496503496503497,8
+Overall,132,43,29,204,-0.46853146853146854,44

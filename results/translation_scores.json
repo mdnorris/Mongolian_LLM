@@ -1,0 +1,2422 @@
+{
+  "reference_columns": [
+    "Proper Translation"
+  ],
+  "all": {
+    "n_items": 204,
+    "automatic": {
+      "Claude": {
+        "n_empty_outputs": 0,
+        "BLEU": 34.33058524307567,
+        "chrF++": 57.47557846824497,
+        "BLEU_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+        "chrF++_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+      },
+      "ChatGPT": {
+        "n_empty_outputs": 0,
+        "BLEU": 35.67350863320373,
+        "chrF++": 57.21234999626543,
+        "BLEU_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+        "chrF++_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+      }
+    },
+    "dimension_scores": {
+      "Fluency": {
+        "Claude": {
+          "mean_across_rated_items": 3.889705882352941,
+          "n_rated_items": 204,
+          "by_rater": {
+            "Oyu": {
+              "n": 204,
+              "mean": 3.8872549019607843
+            },
+            "Uelun": {
+              "n": 204,
+              "mean": 3.892156862745098
+            }
+          },
+          "n_corated": 204,
+          "cohen_kappa_unweighted": 0.15805432722678459
+        },
+        "ChatGPT": {
+          "mean_across_rated_items": 4.1911764705882355,
+          "n_rated_items": 204,
+          "by_rater": {
+            "Oyu": {
+              "n": 204,
+              "mean": 4.161764705882353
+            },
+            "Uelun": {
+              "n": 204,
+              "mean": 4.220588235294118
+            }
+          },
+          "n_corated": 204,
+          "cohen_kappa_unweighted": 0.0430622009569378
+        }
+      },
+      "Adequacy": {
+        "Claude": {
+          "mean_across_rated_items": 4.4068627450980395,
+          "n_rated_items": 204,
+          "by_rater": {
+            "Oyu": {
+              "n": 204,
+              "mean": 3.9901960784313726
+            },
+            "Uelun": {
+              "n": 204,
+              "mean": 4.823529411764706
+            }
+          },
+          "n_corated": 204,
+          "cohen_kappa_unweighted": 0.039135107795410004
+        },
+        "ChatGPT": {
+          "mean_across_rated_items": 4.41421568627451,
+          "n_rated_items": 204,
+          "by_rater": {
+            "Oyu": {
+              "n": 204,
+              "mean": 3.9607843137254903
+            },
+            "Uelun": {
+              "n": 204,
+              "mean": 4.867647058823529
+            }
+          },
+          "n_corated": 204,
+          "cohen_kappa_unweighted": 0.03311735061195104
+        }
+      },
+      "Faithfulness": {
+        "Claude": {
+          "mean_across_rated_items": 4.208333333333333,
+          "n_rated_items": 204,
+          "by_rater": {
+            "Oyu": {
+              "n": 204,
+              "mean": 3.6127450980392157
+            },
+            "Uelun": {
+              "n": 204,
+              "mean": 4.803921568627451
+            }
+          },
+          "n_corated": 204,
+          "cohen_kappa_unweighted": 0.016126601356443105
+        },
+        "ChatGPT": {
+          "mean_across_rated_items": 4.151960784313726,
+          "n_rated_items": 204,
+          "by_rater": {
+            "Oyu": {
+              "n": 204,
+              "mean": 3.4607843137254903
+            },
+            "Uelun": {
+              "n": 203,
+              "mean": 4.847290640394089
+            }
+          },
+          "n_corated": 203,
+          "cohen_kappa_unweighted": -0.0037510656436487637
+        }
+      },
+      "Tone Match": {
+        "Claude": {
+          "mean_across_rated_items": 3.321078431372549,
+          "n_rated_items": 204,
+          "by_rater": {
+            "Oyu": {
+              "n": 204,
+              "mean": 3.0588235294117645
+            },
+            "Uelun": {
+              "n": 204,
+              "mean": 3.5833333333333335
+            }
+          },
+          "n_corated": 204,
+          "cohen_kappa_unweighted": 0.04832013695698695
+        },
+        "ChatGPT": {
+          "mean_across_rated_items": 3.3480392156862746,
+          "n_rated_items": 204,
+          "by_rater": {
+            "Oyu": {
+              "n": 204,
+              "mean": 3.019607843137255
+            },
+            "Uelun": {
+              "n": 204,
+              "mean": 3.676470588235294
+            }
+          },
+          "n_corated": 204,
+          "cohen_kappa_unweighted": -0.03436619718309859
+        }
+      },
+      "Overall": {
+        "Claude": {
+          "mean_across_rated_items": 4.237745098039215,
+          "n_rated_items": 204,
+          "by_rater": {
+            "Oyu": {
+              "n": 204,
+              "mean": 3.8284313725490198
+            },
+            "Uelun": {
+              "n": 204,
+              "mean": 4.647058823529412
+            }
+          },
+          "n_corated": 204,
+          "cohen_kappa_unweighted": 0.009354704164928796
+        },
+        "ChatGPT": {
+          "mean_across_rated_items": 3.698529411764706,
+          "n_rated_items": 204,
+          "by_rater": {
+            "Oyu": {
+              "n": 204,
+              "mean": 2.9313725490196076
+            },
+            "Uelun": {
+              "n": 204,
+              "mean": 4.465686274509804
+            }
+          },
+          "n_corated": 204,
+          "cohen_kappa_unweighted": -0.011159743760688715
+        }
+      }
+    },
+    "paired_human_differences": {
+      "Fluency": {
+        "n_matched_items": 204,
+        "mean_chatgpt_minus_claude": 0.3014705882352941
+      },
+      "Adequacy": {
+        "n_matched_items": 204,
+        "mean_chatgpt_minus_claude": 0.007352941176470588
+      },
+      "Faithfulness": {
+        "n_matched_items": 204,
+        "mean_chatgpt_minus_claude": -0.05392156862745098
+      },
+      "Tone Match": {
+        "n_matched_items": 204,
+        "mean_chatgpt_minus_claude": 0.02696078431372549
+      },
+      "Overall": {
+        "n_matched_items": 204,
+        "mean_chatgpt_minus_claude": -0.5392156862745098
+      }
+    }
+  },
+  "audit": {
+    "identical_outputs": 61,
+    "different_overall_on_identical": {
+      "Oyu": 44,
+      "Uelun": 0
+    },
+    "distinct_mongolian": 204,
+    "bootstrap_replicates": 5000,
+    "seed": 230,
+    "paired_95pct_CI": {
+      "BLEU": [
+        -2.799216277078734,
+        5.03968329142113
+      ],
+      "chrF++": [
+        -2.569653382016734,
+        2.129424318090549
+      ],
+      "Fluency": [
+        0.22303921568627452,
+        0.3799019607843137
+      ],
+      "Adequacy": [
+        -0.061274509803921566,
+        0.07598039215686274
+      ],
+      "Faithfulness": [
+        -0.125,
+        0.024509803921568627
+      ],
+      "Tone Match": [
+        -0.0196078431372549,
+        0.07352941176470588
+      ],
+      "Overall": [
+        -0.6446078431372549,
+        -0.4362745098039216
+      ]
+    },
+    "reference_sensitivity": {
+      "English": {
+        "Claude": {
+          "BLEU": 32.80832462730209,
+          "chrF++": 58.12396135654559
+        },
+        "ChatGPT": {
+          "BLEU": 32.62616035097591,
+          "chrF++": 56.46499560626649
+        }
+      },
+      "Proper Translation": {
+        "Claude": {
+          "BLEU": 34.33058524307567,
+          "chrF++": 57.47557846824497
+        },
+        "ChatGPT": {
+          "BLEU": 35.67350863320373,
+          "chrF++": 57.21234999626543
+        }
+      },
+      "English + Proper Translation": {
+        "Claude": {
+          "BLEU": 39.80645510046724,
+          "chrF++": 61.406573889713975
+        },
+        "ChatGPT": {
+          "BLEU": 39.99013682622423,
+          "chrF++": 60.605387340603926
+        }
+      }
+    }
+  },
+  "by_class_id": {
+    "10": {
+      "n_items": 4,
+      "automatic": {
+        "Claude": {
+          "n_empty_outputs": 0,
+          "BLEU": 15.41756843922179,
+          "chrF++": 37.08934285036435,
+          "BLEU_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+          "chrF++_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+        },
+        "ChatGPT": {
+          "n_empty_outputs": 0,
+          "BLEU": 17.06234423742906,
+          "chrF++": 37.209598028059354,
+          "BLEU_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+          "chrF++_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+        }
+      },
+      "dimension_scores": {
+        "Fluency": {
+          "Claude": {
+            "mean_across_rated_items": 3.625,
+            "n_rated_items": 4,
+            "by_rater": {
+              "Oyu": {
+                "n": 4,
+                "mean": 3.25
+              },
+              "Uelun": {
+                "n": 4,
+                "mean": 4
+              }
+            },
+            "n_corated": 4,
+            "cohen_kappa_unweighted": 0.2727272727272727
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 3.625,
+            "n_rated_items": 4,
+            "by_rater": {
+              "Oyu": {
+                "n": 4,
+                "mean": 3.75
+              },
+              "Uelun": {
+                "n": 4,
+                "mean": 3.5
+              }
+            },
+            "n_corated": 4,
+            "cohen_kappa_unweighted": 0.2
+          }
+        },
+        "Adequacy": {
+          "Claude": {
+            "mean_across_rated_items": 3.875,
+            "n_rated_items": 4,
+            "by_rater": {
+              "Oyu": {
+                "n": 4,
+                "mean": 3
+              },
+              "Uelun": {
+                "n": 4,
+                "mean": 4.75
+              }
+            },
+            "n_corated": 4,
+            "cohen_kappa_unweighted": 0.2
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 3.75,
+            "n_rated_items": 4,
+            "by_rater": {
+              "Oyu": {
+                "n": 4,
+                "mean": 3
+              },
+              "Uelun": {
+                "n": 4,
+                "mean": 4.5
+              }
+            },
+            "n_corated": 4,
+            "cohen_kappa_unweighted": 0.3333333333333333
+          }
+        },
+        "Faithfulness": {
+          "Claude": {
+            "mean_across_rated_items": 3.75,
+            "n_rated_items": 4,
+            "by_rater": {
+              "Oyu": {
+                "n": 4,
+                "mean": 2.75
+              },
+              "Uelun": {
+                "n": 4,
+                "mean": 4.75
+              }
+            },
+            "n_corated": 4,
+            "cohen_kappa_unweighted": 0.2
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 3.375,
+            "n_rated_items": 4,
+            "by_rater": {
+              "Oyu": {
+                "n": 4,
+                "mean": 2.25
+              },
+              "Uelun": {
+                "n": 4,
+                "mean": 4.5
+              }
+            },
+            "n_corated": 4,
+            "cohen_kappa_unweighted": 0.14285714285714285
+          }
+        },
+        "Tone Match": {
+          "Claude": {
+            "mean_across_rated_items": 3.5,
+            "n_rated_items": 4,
+            "by_rater": {
+              "Oyu": {
+                "n": 4,
+                "mean": 3
+              },
+              "Uelun": {
+                "n": 4,
+                "mean": 4
+              }
+            },
+            "n_corated": 4,
+            "cohen_kappa_unweighted": 0.3333333333333333
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 3.25,
+            "n_rated_items": 4,
+            "by_rater": {
+              "Oyu": {
+                "n": 4,
+                "mean": 3
+              },
+              "Uelun": {
+                "n": 4,
+                "mean": 3.5
+              }
+            },
+            "n_corated": 4,
+            "cohen_kappa_unweighted": 0.0
+          }
+        },
+        "Overall": {
+          "Claude": {
+            "mean_across_rated_items": 3.5,
+            "n_rated_items": 4,
+            "by_rater": {
+              "Oyu": {
+                "n": 4,
+                "mean": 2.75
+              },
+              "Uelun": {
+                "n": 4,
+                "mean": 4.25
+              }
+            },
+            "n_corated": 4,
+            "cohen_kappa_unweighted": -0.06666666666666667
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 2.875,
+            "n_rated_items": 4,
+            "by_rater": {
+              "Oyu": {
+                "n": 4,
+                "mean": 2
+              },
+              "Uelun": {
+                "n": 4,
+                "mean": 3.75
+              }
+            },
+            "n_corated": 4,
+            "cohen_kappa_unweighted": -0.14285714285714285
+          }
+        }
+      },
+      "paired_human_differences": {
+        "Fluency": {
+          "n_matched_items": 4,
+          "mean_chatgpt_minus_claude": 0.0
+        },
+        "Adequacy": {
+          "n_matched_items": 4,
+          "mean_chatgpt_minus_claude": -0.125
+        },
+        "Faithfulness": {
+          "n_matched_items": 4,
+          "mean_chatgpt_minus_claude": -0.375
+        },
+        "Tone Match": {
+          "n_matched_items": 4,
+          "mean_chatgpt_minus_claude": -0.25
+        },
+        "Overall": {
+          "n_matched_items": 4,
+          "mean_chatgpt_minus_claude": -0.625
+        }
+      }
+    },
+    "1": {
+      "n_items": 32,
+      "automatic": {
+        "Claude": {
+          "n_empty_outputs": 0,
+          "BLEU": 34.113850122608724,
+          "chrF++": 53.804164446351436,
+          "BLEU_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+          "chrF++_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+        },
+        "ChatGPT": {
+          "n_empty_outputs": 0,
+          "BLEU": 32.25220270117798,
+          "chrF++": 51.78659620746184,
+          "BLEU_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+          "chrF++_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+        }
+      },
+      "dimension_scores": {
+        "Fluency": {
+          "Claude": {
+            "mean_across_rated_items": 3.96875,
+            "n_rated_items": 32,
+            "by_rater": {
+              "Oyu": {
+                "n": 32,
+                "mean": 4
+              },
+              "Uelun": {
+                "n": 32,
+                "mean": 3.9375
+              }
+            },
+            "n_corated": 32,
+            "cohen_kappa_unweighted": -0.046153846153846156
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 4.25,
+            "n_rated_items": 32,
+            "by_rater": {
+              "Oyu": {
+                "n": 32,
+                "mean": 4.09375
+              },
+              "Uelun": {
+                "n": 32,
+                "mean": 4.40625
+              }
+            },
+            "n_corated": 32,
+            "cohen_kappa_unweighted": 0.008156606851549755
+          }
+        },
+        "Adequacy": {
+          "Claude": {
+            "mean_across_rated_items": 4.46875,
+            "n_rated_items": 32,
+            "by_rater": {
+              "Oyu": {
+                "n": 32,
+                "mean": 4.03125
+              },
+              "Uelun": {
+                "n": 32,
+                "mean": 4.90625
+              }
+            },
+            "n_corated": 32,
+            "cohen_kappa_unweighted": 0.012080536912751677
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 4.390625,
+            "n_rated_items": 32,
+            "by_rater": {
+              "Oyu": {
+                "n": 32,
+                "mean": 3.875
+              },
+              "Uelun": {
+                "n": 32,
+                "mean": 4.90625
+              }
+            },
+            "n_corated": 32,
+            "cohen_kappa_unweighted": 0.015945330296127564
+          }
+        },
+        "Faithfulness": {
+          "Claude": {
+            "mean_across_rated_items": 4.359375,
+            "n_rated_items": 32,
+            "by_rater": {
+              "Oyu": {
+                "n": 32,
+                "mean": 3.84375
+              },
+              "Uelun": {
+                "n": 32,
+                "mean": 4.875
+              }
+            },
+            "n_corated": 32,
+            "cohen_kappa_unweighted": 0.021517553793884484
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 4.140625,
+            "n_rated_items": 32,
+            "by_rater": {
+              "Oyu": {
+                "n": 32,
+                "mean": 3.375
+              },
+              "Uelun": {
+                "n": 32,
+                "mean": 4.90625
+              }
+            },
+            "n_corated": 32,
+            "cohen_kappa_unweighted": 0.04579339723109691
+          }
+        },
+        "Tone Match": {
+          "Claude": {
+            "mean_across_rated_items": 3.46875,
+            "n_rated_items": 32,
+            "by_rater": {
+              "Oyu": {
+                "n": 32,
+                "mean": 3.21875
+              },
+              "Uelun": {
+                "n": 32,
+                "mean": 3.71875
+              }
+            },
+            "n_corated": 32,
+            "cohen_kappa_unweighted": -0.04288164665523156
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 3.40625,
+            "n_rated_items": 32,
+            "by_rater": {
+              "Oyu": {
+                "n": 32,
+                "mean": 3.09375
+              },
+              "Uelun": {
+                "n": 32,
+                "mean": 3.71875
+              }
+            },
+            "n_corated": 32,
+            "cohen_kappa_unweighted": -0.13131313131313133
+          }
+        },
+        "Overall": {
+          "Claude": {
+            "mean_across_rated_items": 4.109375,
+            "n_rated_items": 32,
+            "by_rater": {
+              "Oyu": {
+                "n": 32,
+                "mean": 3.71875
+              },
+              "Uelun": {
+                "n": 32,
+                "mean": 4.5
+              }
+            },
+            "n_corated": 32,
+            "cohen_kappa_unweighted": -0.14431673052362706
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 3.640625,
+            "n_rated_items": 32,
+            "by_rater": {
+              "Oyu": {
+                "n": 32,
+                "mean": 2.96875
+              },
+              "Uelun": {
+                "n": 32,
+                "mean": 4.3125
+              }
+            },
+            "n_corated": 32,
+            "cohen_kappa_unweighted": -0.1608222490931076
+          }
+        }
+      },
+      "paired_human_differences": {
+        "Fluency": {
+          "n_matched_items": 32,
+          "mean_chatgpt_minus_claude": 0.28125
+        },
+        "Adequacy": {
+          "n_matched_items": 32,
+          "mean_chatgpt_minus_claude": -0.078125
+        },
+        "Faithfulness": {
+          "n_matched_items": 32,
+          "mean_chatgpt_minus_claude": -0.21875
+        },
+        "Tone Match": {
+          "n_matched_items": 32,
+          "mean_chatgpt_minus_claude": -0.0625
+        },
+        "Overall": {
+          "n_matched_items": 32,
+          "mean_chatgpt_minus_claude": -0.46875
+        }
+      }
+    },
+    "8": {
+      "n_items": 29,
+      "automatic": {
+        "Claude": {
+          "n_empty_outputs": 0,
+          "BLEU": 37.13751822622867,
+          "chrF++": 59.319976439133335,
+          "BLEU_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+          "chrF++_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+        },
+        "ChatGPT": {
+          "n_empty_outputs": 0,
+          "BLEU": 36.85669646296178,
+          "chrF++": 59.57321307054634,
+          "BLEU_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+          "chrF++_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+        }
+      },
+      "dimension_scores": {
+        "Fluency": {
+          "Claude": {
+            "mean_across_rated_items": 3.793103448275862,
+            "n_rated_items": 29,
+            "by_rater": {
+              "Oyu": {
+                "n": 29,
+                "mean": 3.7241379310344827
+              },
+              "Uelun": {
+                "n": 29,
+                "mean": 3.8620689655172415
+              }
+            },
+            "n_corated": 29,
+            "cohen_kappa_unweighted": 0.07838983050847458
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 4.206896551724138,
+            "n_rated_items": 29,
+            "by_rater": {
+              "Oyu": {
+                "n": 29,
+                "mean": 4.172413793103448
+              },
+              "Uelun": {
+                "n": 29,
+                "mean": 4.241379310344827
+              }
+            },
+            "n_corated": 29,
+            "cohen_kappa_unweighted": -0.2224824355971897
+          }
+        },
+        "Adequacy": {
+          "Claude": {
+            "mean_across_rated_items": 4.362068965517241,
+            "n_rated_items": 29,
+            "by_rater": {
+              "Oyu": {
+                "n": 29,
+                "mean": 3.9310344827586206
+              },
+              "Uelun": {
+                "n": 29,
+                "mean": 4.793103448275862
+              }
+            },
+            "n_corated": 29,
+            "cohen_kappa_unweighted": 0.01694915254237288
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 4.379310344827586,
+            "n_rated_items": 29,
+            "by_rater": {
+              "Oyu": {
+                "n": 29,
+                "mean": 3.793103448275862
+              },
+              "Uelun": {
+                "n": 29,
+                "mean": 4.9655172413793105
+              }
+            },
+            "n_corated": 29,
+            "cohen_kappa_unweighted": 0.02109704641350211
+          }
+        },
+        "Faithfulness": {
+          "Claude": {
+            "mean_across_rated_items": 4.120689655172414,
+            "n_rated_items": 29,
+            "by_rater": {
+              "Oyu": {
+                "n": 29,
+                "mean": 3.4482758620689653
+              },
+              "Uelun": {
+                "n": 29,
+                "mean": 4.793103448275862
+              }
+            },
+            "n_corated": 29,
+            "cohen_kappa_unweighted": 0.03186646433990895
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 4.103448275862069,
+            "n_rated_items": 29,
+            "by_rater": {
+              "Oyu": {
+                "n": 29,
+                "mean": 3.2758620689655173
+              },
+              "Uelun": {
+                "n": 29,
+                "mean": 4.931034482758621
+              }
+            },
+            "n_corated": 29,
+            "cohen_kappa_unweighted": -0.025252525252525252
+          }
+        },
+        "Tone Match": {
+          "Claude": {
+            "mean_across_rated_items": 3.189655172413793,
+            "n_rated_items": 29,
+            "by_rater": {
+              "Oyu": {
+                "n": 29,
+                "mean": 3.0344827586206895
+              },
+              "Uelun": {
+                "n": 29,
+                "mean": 3.3448275862068964
+              }
+            },
+            "n_corated": 29,
+            "cohen_kappa_unweighted": 0.09887005649717515
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 3.1724137931034484,
+            "n_rated_items": 29,
+            "by_rater": {
+              "Oyu": {
+                "n": 29,
+                "mean": 3.0344827586206895
+              },
+              "Uelun": {
+                "n": 29,
+                "mean": 3.310344827586207
+              }
+            },
+            "n_corated": 29,
+            "cohen_kappa_unweighted": -0.0661764705882353
+          }
+        },
+        "Overall": {
+          "Claude": {
+            "mean_across_rated_items": 3.9827586206896552,
+            "n_rated_items": 29,
+            "by_rater": {
+              "Oyu": {
+                "n": 29,
+                "mean": 3.6551724137931036
+              },
+              "Uelun": {
+                "n": 29,
+                "mean": 4.310344827586207
+              }
+            },
+            "n_corated": 29,
+            "cohen_kappa_unweighted": -0.04874213836477988
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 3.4655172413793105,
+            "n_rated_items": 29,
+            "by_rater": {
+              "Oyu": {
+                "n": 29,
+                "mean": 2.9655172413793105
+              },
+              "Uelun": {
+                "n": 29,
+                "mean": 3.9655172413793105
+              }
+            },
+            "n_corated": 29,
+            "cohen_kappa_unweighted": 0.02911208151382824
+          }
+        }
+      },
+      "paired_human_differences": {
+        "Fluency": {
+          "n_matched_items": 29,
+          "mean_chatgpt_minus_claude": 0.41379310344827586
+        },
+        "Adequacy": {
+          "n_matched_items": 29,
+          "mean_chatgpt_minus_claude": 0.017241379310344827
+        },
+        "Faithfulness": {
+          "n_matched_items": 29,
+          "mean_chatgpt_minus_claude": -0.017241379310344827
+        },
+        "Tone Match": {
+          "n_matched_items": 29,
+          "mean_chatgpt_minus_claude": -0.017241379310344827
+        },
+        "Overall": {
+          "n_matched_items": 29,
+          "mean_chatgpt_minus_claude": -0.5172413793103449
+        }
+      }
+    },
+    "2": {
+      "n_items": 30,
+      "automatic": {
+        "Claude": {
+          "n_empty_outputs": 0,
+          "BLEU": 11.535901411589776,
+          "chrF++": 44.443334067784654,
+          "BLEU_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+          "chrF++_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+        },
+        "ChatGPT": {
+          "n_empty_outputs": 0,
+          "BLEU": 8.446330595725101,
+          "chrF++": 44.25860500975552,
+          "BLEU_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+          "chrF++_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+        }
+      },
+      "dimension_scores": {
+        "Fluency": {
+          "Claude": {
+            "mean_across_rated_items": 4.466666666666667,
+            "n_rated_items": 30,
+            "by_rater": {
+              "Oyu": {
+                "n": 30,
+                "mean": 4.466666666666667
+              },
+              "Uelun": {
+                "n": 30,
+                "mean": 4.466666666666667
+              }
+            },
+            "n_corated": 30,
+            "cohen_kappa_unweighted": -0.0037174721189591076
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 4.5,
+            "n_rated_items": 30,
+            "by_rater": {
+              "Oyu": {
+                "n": 30,
+                "mean": 4.5
+              },
+              "Uelun": {
+                "n": 30,
+                "mean": 4.5
+              }
+            },
+            "n_corated": 30,
+            "cohen_kappa_unweighted": -0.058823529411764705
+          }
+        },
+        "Adequacy": {
+          "Claude": {
+            "mean_across_rated_items": 4.65,
+            "n_rated_items": 30,
+            "by_rater": {
+              "Oyu": {
+                "n": 30,
+                "mean": 4.466666666666667
+              },
+              "Uelun": {
+                "n": 30,
+                "mean": 4.833333333333333
+              }
+            },
+            "n_corated": 30,
+            "cohen_kappa_unweighted": 0.15294117647058825
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 4.666666666666667,
+            "n_rated_items": 30,
+            "by_rater": {
+              "Oyu": {
+                "n": 30,
+                "mean": 4.466666666666667
+              },
+              "Uelun": {
+                "n": 30,
+                "mean": 4.866666666666666
+              }
+            },
+            "n_corated": 30,
+            "cohen_kappa_unweighted": 0.13875598086124402
+          }
+        },
+        "Faithfulness": {
+          "Claude": {
+            "mean_across_rated_items": 4.516666666666667,
+            "n_rated_items": 30,
+            "by_rater": {
+              "Oyu": {
+                "n": 30,
+                "mean": 4.166666666666667
+              },
+              "Uelun": {
+                "n": 30,
+                "mean": 4.866666666666666
+              }
+            },
+            "n_corated": 30,
+            "cohen_kappa_unweighted": 0.11578947368421053
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 4.45,
+            "n_rated_items": 30,
+            "by_rater": {
+              "Oyu": {
+                "n": 30,
+                "mean": 4
+              },
+              "Uelun": {
+                "n": 30,
+                "mean": 4.9
+              }
+            },
+            "n_corated": 30,
+            "cohen_kappa_unweighted": 0.019230769230769232
+          }
+        },
+        "Tone Match": {
+          "Claude": {
+            "mean_across_rated_items": 3.566666666666667,
+            "n_rated_items": 30,
+            "by_rater": {
+              "Oyu": {
+                "n": 30,
+                "mean": 3
+              },
+              "Uelun": {
+                "n": 30,
+                "mean": 4.133333333333334
+              }
+            },
+            "n_corated": 30,
+            "cohen_kappa_unweighted": 0.0
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 3.566666666666667,
+            "n_rated_items": 30,
+            "by_rater": {
+              "Oyu": {
+                "n": 30,
+                "mean": 3
+              },
+              "Uelun": {
+                "n": 30,
+                "mean": 4.133333333333334
+              }
+            },
+            "n_corated": 30,
+            "cohen_kappa_unweighted": 0.0
+          }
+        },
+        "Overall": {
+          "Claude": {
+            "mean_across_rated_items": 4.5,
+            "n_rated_items": 30,
+            "by_rater": {
+              "Oyu": {
+                "n": 30,
+                "mean": 4.333333333333333
+              },
+              "Uelun": {
+                "n": 30,
+                "mean": 4.666666666666667
+              }
+            },
+            "n_corated": 30,
+            "cohen_kappa_unweighted": 0.10839160839160839
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 3.75,
+            "n_rated_items": 30,
+            "by_rater": {
+              "Oyu": {
+                "n": 30,
+                "mean": 2.8333333333333335
+              },
+              "Uelun": {
+                "n": 30,
+                "mean": 4.666666666666667
+              }
+            },
+            "n_corated": 30,
+            "cohen_kappa_unweighted": 0.05422446406052964
+          }
+        }
+      },
+      "paired_human_differences": {
+        "Fluency": {
+          "n_matched_items": 30,
+          "mean_chatgpt_minus_claude": 0.03333333333333333
+        },
+        "Adequacy": {
+          "n_matched_items": 30,
+          "mean_chatgpt_minus_claude": 0.016666666666666666
+        },
+        "Faithfulness": {
+          "n_matched_items": 30,
+          "mean_chatgpt_minus_claude": -0.06666666666666667
+        },
+        "Tone Match": {
+          "n_matched_items": 30,
+          "mean_chatgpt_minus_claude": 0
+        },
+        "Overall": {
+          "n_matched_items": 30,
+          "mean_chatgpt_minus_claude": -0.75
+        }
+      }
+    },
+    "4": {
+      "n_items": 17,
+      "automatic": {
+        "Claude": {
+          "n_empty_outputs": 0,
+          "BLEU": 34.2562033780111,
+          "chrF++": 56.839589095495,
+          "BLEU_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+          "chrF++_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+        },
+        "ChatGPT": {
+          "n_empty_outputs": 0,
+          "BLEU": 39.190999181687275,
+          "chrF++": 65.19288473307903,
+          "BLEU_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+          "chrF++_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+        }
+      },
+      "dimension_scores": {
+        "Fluency": {
+          "Claude": {
+            "mean_across_rated_items": 3.676470588235294,
+            "n_rated_items": 17,
+            "by_rater": {
+              "Oyu": {
+                "n": 17,
+                "mean": 3.823529411764706
+              },
+              "Uelun": {
+                "n": 17,
+                "mean": 3.5294117647058822
+              }
+            },
+            "n_corated": 17,
+            "cohen_kappa_unweighted": 0.28421052631578947
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 4.235294117647059,
+            "n_rated_items": 17,
+            "by_rater": {
+              "Oyu": {
+                "n": 17,
+                "mean": 4.235294117647059
+              },
+              "Uelun": {
+                "n": 17,
+                "mean": 4.235294117647059
+              }
+            },
+            "n_corated": 17,
+            "cohen_kappa_unweighted": 0.24203821656050956
+          }
+        },
+        "Adequacy": {
+          "Claude": {
+            "mean_across_rated_items": 4.4411764705882355,
+            "n_rated_items": 17,
+            "by_rater": {
+              "Oyu": {
+                "n": 17,
+                "mean": 4
+              },
+              "Uelun": {
+                "n": 17,
+                "mean": 4.882352941176471
+              }
+            },
+            "n_corated": 17,
+            "cohen_kappa_unweighted": -0.02145922746781116
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 4.294117647058823,
+            "n_rated_items": 17,
+            "by_rater": {
+              "Oyu": {
+                "n": 17,
+                "mean": 3.9411764705882355
+              },
+              "Uelun": {
+                "n": 17,
+                "mean": 4.647058823529412
+              }
+            },
+            "n_corated": 17,
+            "cohen_kappa_unweighted": 0.05150214592274678
+          }
+        },
+        "Faithfulness": {
+          "Claude": {
+            "mean_across_rated_items": 4.117647058823529,
+            "n_rated_items": 17,
+            "by_rater": {
+              "Oyu": {
+                "n": 17,
+                "mean": 3.588235294117647
+              },
+              "Uelun": {
+                "n": 17,
+                "mean": 4.647058823529412
+              }
+            },
+            "n_corated": 17,
+            "cohen_kappa_unweighted": 0.032520325203252036
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 4.088235294117647,
+            "n_rated_items": 17,
+            "by_rater": {
+              "Oyu": {
+                "n": 17,
+                "mean": 3.5294117647058822
+              },
+              "Uelun": {
+                "n": 17,
+                "mean": 4.647058823529412
+              }
+            },
+            "n_corated": 17,
+            "cohen_kappa_unweighted": -0.01276595744680851
+          }
+        },
+        "Tone Match": {
+          "Claude": {
+            "mean_across_rated_items": 3.2058823529411766,
+            "n_rated_items": 17,
+            "by_rater": {
+              "Oyu": {
+                "n": 17,
+                "mean": 3
+              },
+              "Uelun": {
+                "n": 17,
+                "mean": 3.411764705882353
+              }
+            },
+            "n_corated": 17,
+            "cohen_kappa_unweighted": 0.0
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 3.411764705882353,
+            "n_rated_items": 17,
+            "by_rater": {
+              "Oyu": {
+                "n": 17,
+                "mean": 3
+              },
+              "Uelun": {
+                "n": 17,
+                "mean": 3.823529411764706
+              }
+            },
+            "n_corated": 17,
+            "cohen_kappa_unweighted": 0.0
+          }
+        },
+        "Overall": {
+          "Claude": {
+            "mean_across_rated_items": 4.4411764705882355,
+            "n_rated_items": 17,
+            "by_rater": {
+              "Oyu": {
+                "n": 17,
+                "mean": 4.0588235294117645
+              },
+              "Uelun": {
+                "n": 17,
+                "mean": 4.823529411764706
+              }
+            },
+            "n_corated": 17,
+            "cohen_kappa_unweighted": 0.03317535545023697
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 3.764705882352941,
+            "n_rated_items": 17,
+            "by_rater": {
+              "Oyu": {
+                "n": 17,
+                "mean": 3.0588235294117645
+              },
+              "Uelun": {
+                "n": 17,
+                "mean": 4.470588235294118
+              }
+            },
+            "n_corated": 17,
+            "cohen_kappa_unweighted": 0.03070175438596491
+          }
+        }
+      },
+      "paired_human_differences": {
+        "Fluency": {
+          "n_matched_items": 17,
+          "mean_chatgpt_minus_claude": 0.5588235294117647
+        },
+        "Adequacy": {
+          "n_matched_items": 17,
+          "mean_chatgpt_minus_claude": -0.14705882352941177
+        },
+        "Faithfulness": {
+          "n_matched_items": 17,
+          "mean_chatgpt_minus_claude": -0.029411764705882353
+        },
+        "Tone Match": {
+          "n_matched_items": 17,
+          "mean_chatgpt_minus_claude": 0.20588235294117646
+        },
+        "Overall": {
+          "n_matched_items": 17,
+          "mean_chatgpt_minus_claude": -0.6764705882352942
+        }
+      }
+    },
+    "3": {
+      "n_items": 25,
+      "automatic": {
+        "Claude": {
+          "n_empty_outputs": 0,
+          "BLEU": 28.124984742795583,
+          "chrF++": 53.52377389533051,
+          "BLEU_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+          "chrF++_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+        },
+        "ChatGPT": {
+          "n_empty_outputs": 0,
+          "BLEU": 26.848077333657955,
+          "chrF++": 51.41549390870538,
+          "BLEU_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+          "chrF++_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+        }
+      },
+      "dimension_scores": {
+        "Fluency": {
+          "Claude": {
+            "mean_across_rated_items": 3.9,
+            "n_rated_items": 25,
+            "by_rater": {
+              "Oyu": {
+                "n": 25,
+                "mean": 4
+              },
+              "Uelun": {
+                "n": 25,
+                "mean": 3.8
+              }
+            },
+            "n_corated": 25,
+            "cohen_kappa_unweighted": -0.004016064257028112
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 4.0,
+            "n_rated_items": 25,
+            "by_rater": {
+              "Oyu": {
+                "n": 25,
+                "mean": 3.96
+              },
+              "Uelun": {
+                "n": 25,
+                "mean": 4.04
+              }
+            },
+            "n_corated": 25,
+            "cohen_kappa_unweighted": 0.028268551236749116
+          }
+        },
+        "Adequacy": {
+          "Claude": {
+            "mean_across_rated_items": 4.36,
+            "n_rated_items": 25,
+            "by_rater": {
+              "Oyu": {
+                "n": 25,
+                "mean": 3.96
+              },
+              "Uelun": {
+                "n": 25,
+                "mean": 4.76
+              }
+            },
+            "n_corated": 25,
+            "cohen_kappa_unweighted": 0.04021937842778794
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 4.38,
+            "n_rated_items": 25,
+            "by_rater": {
+              "Oyu": {
+                "n": 25,
+                "mean": 3.8
+              },
+              "Uelun": {
+                "n": 25,
+                "mean": 4.96
+              }
+            },
+            "n_corated": 25,
+            "cohen_kappa_unweighted": -0.03046594982078853
+          }
+        },
+        "Faithfulness": {
+          "Claude": {
+            "mean_across_rated_items": 4.04,
+            "n_rated_items": 25,
+            "by_rater": {
+              "Oyu": {
+                "n": 25,
+                "mean": 3.32
+              },
+              "Uelun": {
+                "n": 25,
+                "mean": 4.76
+              }
+            },
+            "n_corated": 25,
+            "cohen_kappa_unweighted": -0.015901060070671377
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 3.96,
+            "n_rated_items": 25,
+            "by_rater": {
+              "Oyu": {
+                "n": 25,
+                "mean": 3.12
+              },
+              "Uelun": {
+                "n": 25,
+                "mean": 4.8
+              }
+            },
+            "n_corated": 25,
+            "cohen_kappa_unweighted": -0.056338028169014086
+          }
+        },
+        "Tone Match": {
+          "Claude": {
+            "mean_across_rated_items": 3.12,
+            "n_rated_items": 25,
+            "by_rater": {
+              "Oyu": {
+                "n": 25,
+                "mean": 3
+              },
+              "Uelun": {
+                "n": 25,
+                "mean": 3.24
+              }
+            },
+            "n_corated": 25,
+            "cohen_kappa_unweighted": 0.0
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 3.22,
+            "n_rated_items": 25,
+            "by_rater": {
+              "Oyu": {
+                "n": 25,
+                "mean": 3
+              },
+              "Uelun": {
+                "n": 25,
+                "mean": 3.44
+              }
+            },
+            "n_corated": 25,
+            "cohen_kappa_unweighted": 0.0
+          }
+        },
+        "Overall": {
+          "Claude": {
+            "mean_across_rated_items": 4.22,
+            "n_rated_items": 25,
+            "by_rater": {
+              "Oyu": {
+                "n": 25,
+                "mean": 3.76
+              },
+              "Uelun": {
+                "n": 25,
+                "mean": 4.68
+              }
+            },
+            "n_corated": 25,
+            "cohen_kappa_unweighted": 0.04030710172744722
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 3.56,
+            "n_rated_items": 25,
+            "by_rater": {
+              "Oyu": {
+                "n": 25,
+                "mean": 2.64
+              },
+              "Uelun": {
+                "n": 25,
+                "mean": 4.48
+              }
+            },
+            "n_corated": 25,
+            "cohen_kappa_unweighted": 0.0036231884057971015
+          }
+        }
+      },
+      "paired_human_differences": {
+        "Fluency": {
+          "n_matched_items": 25,
+          "mean_chatgpt_minus_claude": 0.1
+        },
+        "Adequacy": {
+          "n_matched_items": 25,
+          "mean_chatgpt_minus_claude": 0.02
+        },
+        "Faithfulness": {
+          "n_matched_items": 25,
+          "mean_chatgpt_minus_claude": -0.08
+        },
+        "Tone Match": {
+          "n_matched_items": 25,
+          "mean_chatgpt_minus_claude": 0.1
+        },
+        "Overall": {
+          "n_matched_items": 25,
+          "mean_chatgpt_minus_claude": -0.66
+        }
+      }
+    },
+    "5": {
+      "n_items": 20,
+      "automatic": {
+        "Claude": {
+          "n_empty_outputs": 0,
+          "BLEU": 34.207393044032784,
+          "chrF++": 60.70437651208371,
+          "BLEU_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+          "chrF++_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+        },
+        "ChatGPT": {
+          "n_empty_outputs": 0,
+          "BLEU": 38.25093491613869,
+          "chrF++": 61.311140457478345,
+          "BLEU_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+          "chrF++_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+        }
+      },
+      "dimension_scores": {
+        "Fluency": {
+          "Claude": {
+            "mean_across_rated_items": 3.7,
+            "n_rated_items": 20,
+            "by_rater": {
+              "Oyu": {
+                "n": 20,
+                "mean": 3.55
+              },
+              "Uelun": {
+                "n": 20,
+                "mean": 3.85
+              }
+            },
+            "n_corated": 20,
+            "cohen_kappa_unweighted": 0.17050691244239632
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 3.95,
+            "n_rated_items": 20,
+            "by_rater": {
+              "Oyu": {
+                "n": 20,
+                "mean": 3.95
+              },
+              "Uelun": {
+                "n": 20,
+                "mean": 3.95
+              }
+            },
+            "n_corated": 20,
+            "cohen_kappa_unweighted": 0.03225806451612903
+          }
+        },
+        "Adequacy": {
+          "Claude": {
+            "mean_across_rated_items": 4.425,
+            "n_rated_items": 20,
+            "by_rater": {
+              "Oyu": {
+                "n": 20,
+                "mean": 3.95
+              },
+              "Uelun": {
+                "n": 20,
+                "mean": 4.9
+              }
+            },
+            "n_corated": 20,
+            "cohen_kappa_unweighted": -0.006289308176100629
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 4.475,
+            "n_rated_items": 20,
+            "by_rater": {
+              "Oyu": {
+                "n": 20,
+                "mean": 4
+              },
+              "Uelun": {
+                "n": 20,
+                "mean": 4.95
+              }
+            },
+            "n_corated": 20,
+            "cohen_kappa_unweighted": 0.017341040462427744
+          }
+        },
+        "Faithfulness": {
+          "Claude": {
+            "mean_across_rated_items": 4.325,
+            "n_rated_items": 20,
+            "by_rater": {
+              "Oyu": {
+                "n": 20,
+                "mean": 3.75
+              },
+              "Uelun": {
+                "n": 20,
+                "mean": 4.9
+              }
+            },
+            "n_corated": 20,
+            "cohen_kappa_unweighted": -0.04938271604938271
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 4.225,
+            "n_rated_items": 20,
+            "by_rater": {
+              "Oyu": {
+                "n": 20,
+                "mean": 3.5
+              },
+              "Uelun": {
+                "n": 20,
+                "mean": 4.95
+              }
+            },
+            "n_corated": 20,
+            "cohen_kappa_unweighted": -0.030927835051546393
+          }
+        },
+        "Tone Match": {
+          "Claude": {
+            "mean_across_rated_items": 3.3,
+            "n_rated_items": 20,
+            "by_rater": {
+              "Oyu": {
+                "n": 20,
+                "mean": 3.05
+              },
+              "Uelun": {
+                "n": 20,
+                "mean": 3.55
+              }
+            },
+            "n_corated": 20,
+            "cohen_kappa_unweighted": 0.038461538461538464
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 3.35,
+            "n_rated_items": 20,
+            "by_rater": {
+              "Oyu": {
+                "n": 20,
+                "mean": 3
+              },
+              "Uelun": {
+                "n": 20,
+                "mean": 3.7
+              }
+            },
+            "n_corated": 20,
+            "cohen_kappa_unweighted": 0.0
+          }
+        },
+        "Overall": {
+          "Claude": {
+            "mean_across_rated_items": 4.225,
+            "n_rated_items": 20,
+            "by_rater": {
+              "Oyu": {
+                "n": 20,
+                "mean": 3.9
+              },
+              "Uelun": {
+                "n": 20,
+                "mean": 4.55
+              }
+            },
+            "n_corated": 20,
+            "cohen_kappa_unweighted": 0.05405405405405406
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 3.675,
+            "n_rated_items": 20,
+            "by_rater": {
+              "Oyu": {
+                "n": 20,
+                "mean": 3
+              },
+              "Uelun": {
+                "n": 20,
+                "mean": 4.35
+              }
+            },
+            "n_corated": 20,
+            "cohen_kappa_unweighted": -0.039755351681957186
+          }
+        }
+      },
+      "paired_human_differences": {
+        "Fluency": {
+          "n_matched_items": 20,
+          "mean_chatgpt_minus_claude": 0.25
+        },
+        "Adequacy": {
+          "n_matched_items": 20,
+          "mean_chatgpt_minus_claude": 0.05
+        },
+        "Faithfulness": {
+          "n_matched_items": 20,
+          "mean_chatgpt_minus_claude": -0.1
+        },
+        "Tone Match": {
+          "n_matched_items": 20,
+          "mean_chatgpt_minus_claude": 0.05
+        },
+        "Overall": {
+          "n_matched_items": 20,
+          "mean_chatgpt_minus_claude": -0.55
+        }
+      }
+    },
+    "7": {
+      "n_items": 19,
+      "automatic": {
+        "Claude": {
+          "n_empty_outputs": 0,
+          "BLEU": 55.855201270487306,
+          "chrF++": 74.39677872273705,
+          "BLEU_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+          "chrF++_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+        },
+        "ChatGPT": {
+          "n_empty_outputs": 0,
+          "BLEU": 57.61496840008474,
+          "chrF++": 74.30407081578757,
+          "BLEU_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+          "chrF++_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+        }
+      },
+      "dimension_scores": {
+        "Fluency": {
+          "Claude": {
+            "mean_across_rated_items": 3.8684210526315788,
+            "n_rated_items": 19,
+            "by_rater": {
+              "Oyu": {
+                "n": 19,
+                "mean": 3.9473684210526314
+              },
+              "Uelun": {
+                "n": 19,
+                "mean": 3.789473684210526
+              }
+            },
+            "n_corated": 19,
+            "cohen_kappa_unweighted": -0.12871287128712872
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 4.131578947368421,
+            "n_rated_items": 19,
+            "by_rater": {
+              "Oyu": {
+                "n": 19,
+                "mean": 4.2105263157894735
+              },
+              "Uelun": {
+                "n": 19,
+                "mean": 4.052631578947368
+              }
+            },
+            "n_corated": 19,
+            "cohen_kappa_unweighted": -0.09016393442622951
+          }
+        },
+        "Adequacy": {
+          "Claude": {
+            "mean_across_rated_items": 4.315789473684211,
+            "n_rated_items": 19,
+            "by_rater": {
+              "Oyu": {
+                "n": 19,
+                "mean": 4.052631578947368
+              },
+              "Uelun": {
+                "n": 19,
+                "mean": 4.578947368421052
+              }
+            },
+            "n_corated": 19,
+            "cohen_kappa_unweighted": 0.06666666666666667
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 4.315789473684211,
+            "n_rated_items": 19,
+            "by_rater": {
+              "Oyu": {
+                "n": 19,
+                "mean": 4.052631578947368
+              },
+              "Uelun": {
+                "n": 19,
+                "mean": 4.578947368421052
+              }
+            },
+            "n_corated": 19,
+            "cohen_kappa_unweighted": 0.02875399361022364
+          }
+        },
+        "Faithfulness": {
+          "Claude": {
+            "mean_across_rated_items": 4.184210526315789,
+            "n_rated_items": 19,
+            "by_rater": {
+              "Oyu": {
+                "n": 19,
+                "mean": 3.789473684210526
+              },
+              "Uelun": {
+                "n": 19,
+                "mean": 4.578947368421052
+              }
+            },
+            "n_corated": 19,
+            "cohen_kappa_unweighted": 0.11151079136690648
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 4.2368421052631575,
+            "n_rated_items": 19,
+            "by_rater": {
+              "Oyu": {
+                "n": 19,
+                "mean": 3.8421052631578947
+              },
+              "Uelun": {
+                "n": 19,
+                "mean": 4.631578947368421
+              }
+            },
+            "n_corated": 19,
+            "cohen_kappa_unweighted": 0.04316546762589928
+          }
+        },
+        "Tone Match": {
+          "Claude": {
+            "mean_across_rated_items": 3.4473684210526314,
+            "n_rated_items": 19,
+            "by_rater": {
+              "Oyu": {
+                "n": 19,
+                "mean": 3.1052631578947367
+              },
+              "Uelun": {
+                "n": 19,
+                "mean": 3.789473684210526
+              }
+            },
+            "n_corated": 19,
+            "cohen_kappa_unweighted": 0.088
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 3.3157894736842106,
+            "n_rated_items": 19,
+            "by_rater": {
+              "Oyu": {
+                "n": 19,
+                "mean": 3
+              },
+              "Uelun": {
+                "n": 19,
+                "mean": 3.6315789473684212
+              }
+            },
+            "n_corated": 19,
+            "cohen_kappa_unweighted": 0.0
+          }
+        },
+        "Overall": {
+          "Claude": {
+            "mean_across_rated_items": 4.394736842105263,
+            "n_rated_items": 19,
+            "by_rater": {
+              "Oyu": {
+                "n": 19,
+                "mean": 3.8421052631578947
+              },
+              "Uelun": {
+                "n": 19,
+                "mean": 4.947368421052632
+              }
+            },
+            "n_corated": 19,
+            "cohen_kappa_unweighted": 0.008695652173913044
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 4.157894736842105,
+            "n_rated_items": 19,
+            "by_rater": {
+              "Oyu": {
+                "n": 19,
+                "mean": 3.4210526315789473
+              },
+              "Uelun": {
+                "n": 19,
+                "mean": 4.894736842105263
+              }
+            },
+            "n_corated": 19,
+            "cohen_kappa_unweighted": 0.0
+          }
+        }
+      },
+      "paired_human_differences": {
+        "Fluency": {
+          "n_matched_items": 19,
+          "mean_chatgpt_minus_claude": 0.2631578947368421
+        },
+        "Adequacy": {
+          "n_matched_items": 19,
+          "mean_chatgpt_minus_claude": 0.0
+        },
+        "Faithfulness": {
+          "n_matched_items": 19,
+          "mean_chatgpt_minus_claude": 0.05263157894736842
+        },
+        "Tone Match": {
+          "n_matched_items": 19,
+          "mean_chatgpt_minus_claude": -0.13157894736842105
+        },
+        "Overall": {
+          "n_matched_items": 19,
+          "mean_chatgpt_minus_claude": -0.23684210526315788
+        }
+      }
+    },
+    "6": {
+      "n_items": 15,
+      "automatic": {
+        "Claude": {
+          "n_empty_outputs": 0,
+          "BLEU": 23.711349339420565,
+          "chrF++": 52.85840539316145,
+          "BLEU_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+          "chrF++_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+        },
+        "ChatGPT": {
+          "n_empty_outputs": 0,
+          "BLEU": 24.753140729073973,
+          "chrF++": 47.921958551801275,
+          "BLEU_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+          "chrF++_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+        }
+      },
+      "dimension_scores": {
+        "Fluency": {
+          "Claude": {
+            "mean_across_rated_items": 3.566666666666667,
+            "n_rated_items": 15,
+            "by_rater": {
+              "Oyu": {
+                "n": 15,
+                "mean": 3.533333333333333
+              },
+              "Uelun": {
+                "n": 15,
+                "mean": 3.6
+              }
+            },
+            "n_corated": 15,
+            "cohen_kappa_unweighted": 0.05511811023622047
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 4.1,
+            "n_rated_items": 15,
+            "by_rater": {
+              "Oyu": {
+                "n": 15,
+                "mean": 4.2
+              },
+              "Uelun": {
+                "n": 15,
+                "mean": 4
+              }
+            },
+            "n_corated": 15,
+            "cohen_kappa_unweighted": 0.0
+          }
+        },
+        "Adequacy": {
+          "Claude": {
+            "mean_across_rated_items": 4.2,
+            "n_rated_items": 15,
+            "by_rater": {
+              "Oyu": {
+                "n": 15,
+                "mean": 3.6
+              },
+              "Uelun": {
+                "n": 15,
+                "mean": 4.8
+              }
+            },
+            "n_corated": 15,
+            "cohen_kappa_unweighted": 0.03225806451612903
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 4.4,
+            "n_rated_items": 15,
+            "by_rater": {
+              "Oyu": {
+                "n": 15,
+                "mean": 3.8666666666666667
+              },
+              "Uelun": {
+                "n": 15,
+                "mean": 4.933333333333334
+              }
+            },
+            "n_corated": 15,
+            "cohen_kappa_unweighted": 0.0374331550802139
+          }
+        },
+        "Faithfulness": {
+          "Claude": {
+            "mean_across_rated_items": 4.0,
+            "n_rated_items": 15,
+            "by_rater": {
+              "Oyu": {
+                "n": 15,
+                "mean": 3.2
+              },
+              "Uelun": {
+                "n": 15,
+                "mean": 4.8
+              }
+            },
+            "n_corated": 15,
+            "cohen_kappa_unweighted": -0.11940298507462686
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 4.133333333333334,
+            "n_rated_items": 15,
+            "by_rater": {
+              "Oyu": {
+                "n": 15,
+                "mean": 3.3333333333333335
+              },
+              "Uelun": {
+                "n": 15,
+                "mean": 4.933333333333334
+              }
+            },
+            "n_corated": 15,
+            "cohen_kappa_unweighted": -0.014492753623188406
+          }
+        },
+        "Tone Match": {
+          "Claude": {
+            "mean_across_rated_items": 3.2333333333333334,
+            "n_rated_items": 15,
+            "by_rater": {
+              "Oyu": {
+                "n": 15,
+                "mean": 3.066666666666667
+              },
+              "Uelun": {
+                "n": 15,
+                "mean": 3.4
+              }
+            },
+            "n_corated": 15,
+            "cohen_kappa_unweighted": 0.1111111111111111
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 3.3333333333333335,
+            "n_rated_items": 15,
+            "by_rater": {
+              "Oyu": {
+                "n": 15,
+                "mean": 3
+              },
+              "Uelun": {
+                "n": 15,
+                "mean": 3.6666666666666665
+              }
+            },
+            "n_corated": 15,
+            "cohen_kappa_unweighted": 0.0
+          }
+        },
+        "Overall": {
+          "Claude": {
+            "mean_across_rated_items": 4.3,
+            "n_rated_items": 15,
+            "by_rater": {
+              "Oyu": {
+                "n": 15,
+                "mean": 3.6
+              },
+              "Uelun": {
+                "n": 15,
+                "mean": 5
+              }
+            },
+            "n_corated": 15,
+            "cohen_kappa_unweighted": 0.0
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 4.0,
+            "n_rated_items": 15,
+            "by_rater": {
+              "Oyu": {
+                "n": 15,
+                "mean": 3.066666666666667
+              },
+              "Uelun": {
+                "n": 15,
+                "mean": 4.933333333333334
+              }
+            },
+            "n_corated": 15,
+            "cohen_kappa_unweighted": 0.017857142857142856
+          }
+        }
+      },
+      "paired_human_differences": {
+        "Fluency": {
+          "n_matched_items": 15,
+          "mean_chatgpt_minus_claude": 0.5333333333333333
+        },
+        "Adequacy": {
+          "n_matched_items": 15,
+          "mean_chatgpt_minus_claude": 0.2
+        },
+        "Faithfulness": {
+          "n_matched_items": 15,
+          "mean_chatgpt_minus_claude": 0.13333333333333333
+        },
+        "Tone Match": {
+          "n_matched_items": 15,
+          "mean_chatgpt_minus_claude": 0.1
+        },
+        "Overall": {
+          "n_matched_items": 15,
+          "mean_chatgpt_minus_claude": -0.3
+        }
+      }
+    },
+    "9": {
+      "n_items": 13,
+      "automatic": {
+        "Claude": {
+          "n_empty_outputs": 0,
+          "BLEU": 31.47153390097395,
+          "chrF++": 53.70818191110786,
+          "BLEU_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+          "chrF++_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+        },
+        "ChatGPT": {
+          "n_empty_outputs": 0,
+          "BLEU": 30.68311891875989,
+          "chrF++": 54.15496703857398,
+          "BLEU_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1",
+          "chrF++_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1"
+        }
+      },
+      "dimension_scores": {
+        "Fluency": {
+          "Claude": {
+            "mean_across_rated_items": 3.6153846153846154,
+            "n_rated_items": 13,
+            "by_rater": {
+              "Oyu": {
+                "n": 13,
+                "mean": 3.5384615384615383
+              },
+              "Uelun": {
+                "n": 13,
+                "mean": 3.6923076923076925
+              }
+            },
+            "n_corated": 13,
+            "cohen_kappa_unweighted": 0.3010752688172043
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 4.346153846153846,
+            "n_rated_items": 13,
+            "by_rater": {
+              "Oyu": {
+                "n": 13,
+                "mean": 4.153846153846154
+              },
+              "Uelun": {
+                "n": 13,
+                "mean": 4.538461538461538
+              }
+            },
+            "n_corated": 13,
+            "cohen_kappa_unweighted": -0.02247191011235955
+          }
+        },
+        "Adequacy": {
+          "Claude": {
+            "mean_across_rated_items": 4.346153846153846,
+            "n_rated_items": 13,
+            "by_rater": {
+              "Oyu": {
+                "n": 13,
+                "mean": 3.6923076923076925
+              },
+              "Uelun": {
+                "n": 13,
+                "mean": 5
+              }
+            },
+            "n_corated": 13,
+            "cohen_kappa_unweighted": 0.0
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 4.461538461538462,
+            "n_rated_items": 13,
+            "by_rater": {
+              "Oyu": {
+                "n": 13,
+                "mean": 3.923076923076923
+              },
+              "Uelun": {
+                "n": 13,
+                "mean": 5
+              }
+            },
+            "n_corated": 13,
+            "cohen_kappa_unweighted": 0.0
+          }
+        },
+        "Faithfulness": {
+          "Claude": {
+            "mean_across_rated_items": 4.0,
+            "n_rated_items": 13,
+            "by_rater": {
+              "Oyu": {
+                "n": 13,
+                "mean": 3
+              },
+              "Uelun": {
+                "n": 13,
+                "mean": 5
+              }
+            },
+            "n_corated": 13,
+            "cohen_kappa_unweighted": 0.0
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 4.076923076923077,
+            "n_rated_items": 13,
+            "by_rater": {
+              "Oyu": {
+                "n": 13,
+                "mean": 3.3076923076923075
+              },
+              "Uelun": {
+                "n": 12,
+                "mean": 4.916666666666667
+              }
+            },
+            "n_corated": 12,
+            "cohen_kappa_unweighted": -0.02857142857142857
+          }
+        },
+        "Tone Match": {
+          "Claude": {
+            "mean_across_rated_items": 3.1153846153846154,
+            "n_rated_items": 13,
+            "by_rater": {
+              "Oyu": {
+                "n": 13,
+                "mean": 3
+              },
+              "Uelun": {
+                "n": 13,
+                "mean": 3.230769230769231
+              }
+            },
+            "n_corated": 13,
+            "cohen_kappa_unweighted": 0.0
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 3.3461538461538463,
+            "n_rated_items": 13,
+            "by_rater": {
+              "Oyu": {
+                "n": 13,
+                "mean": 3
+              },
+              "Uelun": {
+                "n": 13,
+                "mean": 3.6923076923076925
+              }
+            },
+            "n_corated": 13,
+            "cohen_kappa_unweighted": 0.0
+          }
+        },
+        "Overall": {
+          "Claude": {
+            "mean_across_rated_items": 4.230769230769231,
+            "n_rated_items": 13,
+            "by_rater": {
+              "Oyu": {
+                "n": 13,
+                "mean": 3.6153846153846154
+              },
+              "Uelun": {
+                "n": 13,
+                "mean": 4.846153846153846
+              }
+            },
+            "n_corated": 13,
+            "cohen_kappa_unweighted": -0.03048780487804878
+          },
+          "ChatGPT": {
+            "mean_across_rated_items": 3.6923076923076925,
+            "n_rated_items": 13,
+            "by_rater": {
+              "Oyu": {
+                "n": 13,
+                "mean": 2.6923076923076925
+              },
+              "Uelun": {
+                "n": 13,
+                "mean": 4.6923076923076925
+              }
+            },
+            "n_corated": 13,
+            "cohen_kappa_unweighted": -0.04
+          }
+        }
+      },
+      "paired_human_differences": {
+        "Fluency": {
+          "n_matched_items": 13,
+          "mean_chatgpt_minus_claude": 0.7307692307692307
+        },
+        "Adequacy": {
+          "n_matched_items": 13,
+          "mean_chatgpt_minus_claude": 0.11538461538461539
+        },
+        "Faithfulness": {
+          "n_matched_items": 13,
+          "mean_chatgpt_minus_claude": 0.11538461538461539
+        },
+        "Tone Match": {
+          "n_matched_items": 13,
+          "mean_chatgpt_minus_claude": 0.23076923076923078
+        },
+        "Overall": {
+          "n_matched_items": 13,
+          "mean_chatgpt_minus_claude": -0.5384615384615384
+        }
+      }
+    }
+  }
+}
